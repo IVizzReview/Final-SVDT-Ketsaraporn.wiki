@@ -20,11 +20,21 @@
 
 ***
 
+## Acceptance Test
+| Case No | Case Name | Case Decription | Input | Expected Result | Test Result |
+| :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
+| 1 | ค้นหาหลักสูตรจากชื่อคณะ | ค้นหาจาหชื่อคณะ | { tags: "เทคโนโลยีสารสนเทศ"} | { data: [ {id: 1}] } | แสดงรายการหลักสูตร |
+
+***
+
+
 ## Technical
 ### Frontend
 พัฒนาโดย Vue.js และ Bootstrap
 ### Backend
 พัฒนาโดย Node.js และ express
+
+### Search Curriculum Page
 
 ### Search Curriculum Api
 > ใช้สำหรับค้นหาหลักสูตรระดับปริญญาตรี
