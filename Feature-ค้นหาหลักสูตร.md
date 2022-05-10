@@ -42,7 +42,7 @@
 ***
 
 ## Database
-### Menu Data Structure  
+### Data Structure  
 | Attributes | Datatype |
 | ------------- | ------------- |
 | ID | String (Auto generate) |
