@@ -39,6 +39,15 @@
   * 404 Not Found: หากไม่มีผลลัพธ์การค้นหา
   * 500 Internal Server Error: หาก Server backend เกิดข้อผิดพลาด
 
+***
 
-
-
+## Database
+### Menu Data Structure  
+| Attributes | Datatype |
+| ------------- | ------------- |
+| ID | String (Auto generate) |
+| name | String |
+| description| String |
+| plan| String |
+| time| String |
+| tags | Array[String] |
